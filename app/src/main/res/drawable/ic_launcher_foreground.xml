@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Calculator Mask Frame -->
+    <path
+        android:fillColor="#E5E5EA"
+        android:pathData="M34,30 h40 a10,10 0 0 1 10,10 v40 a10,10 0 0 1 -10,10 h-40 a10,10 0 0 1 -10,-10 v-40 a10,10 0 0 1 10,-10 z" />
+        
+    <!-- Top Display Screen -->
+    <path
+        android:fillColor="#1C1C1E"
+        android:pathData="M38,34 h32 a2,2 0 0 1 2,2 v8 a2,2 0 0 1 -2,2 h-32 a2,2 0 0 1 -2,-2 v-8 a2,2 0 0 1 2,-2 z" />
+        
+    <!-- Grid of Calculator Keys (Simulated with simple vector bars) -->
+    <!-- Button 1 (Top Left) -->
+    <path
+        android:fillColor="#3A3A3C"
+        android:pathData="M38,50 h14 v10 h-14 z" />
+    <!-- Button 2 (Top Right) -->
+    <path
+        android:fillColor="#3A3A3C"
+        android:pathData="M56,50 h14 v10 h-14 z" />
+    <!-- Button 3 (Bottom Left) -->
+    <path
+        android:fillColor="#3A3A3C"
+        android:pathData="M38,64 h14 v10 h-14 z" />
+    <!-- Button 4 (Bottom Right - Action "=") -->
+    <path
+        android:fillColor="#FF9500"
+        android:pathData="M56,64 h14 v10 h-14 z" />
+        
+    <!-- Inner Accent details for Display -->
+    <path
+        android:fillColor="#30D158"
+        android:pathData="M64,37 h4 v2 h-4 z" />
+</vector>
